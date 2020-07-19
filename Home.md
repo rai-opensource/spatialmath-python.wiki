@@ -43,7 +43,7 @@ A is for "array" and is the underlying NumPy representation of the type, a matri
 
 For most types the arithmetic operators `*`, `/`, `+`, `-` and `**` are overloaded.  Some general principles:
 
-* The inplace operations are supported, ie. `*=` and `+=` using the dunder methods `__iXXX___`
+* Some inplace operations are supported, ie. `*=` and `/=` using the dunder methods `__iXXX___`
 * If operations is commutative the operator support this, eg. `a * b` or `b * a` are equivalent
 * If the result of an operation is not in the group the result will be a numpy array
 * The operation performed depends on the types of the left and right operands
