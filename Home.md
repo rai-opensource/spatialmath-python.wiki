@@ -50,16 +50,16 @@ For most types the arithmetic operators `*`, `/`, `+`, `-` and `**` are overload
 * Each class supports its own operators
 * For operations that involve different types, the support is implemented by the left-hand class
  
-# Support list operations
+# Supported list operations
 
-* reverse
-* append
-* extend
-* insert
-* len
-* clear
-* pop
+* `reverse`
+* `append`
+* `extend`
+* `insert`
+* `len`
+* `clear`
+* `pop`
 
-Unsupported list operations are count, index, sort, remove
-* 
+Other standard list operations are not supported since they make little sense in this context: `count`, `index`, `sort`, `remove`
+
 
