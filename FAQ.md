@@ -1,6 +1,6 @@
-- [Convert pose object to NumPy array](Convert-pose-object-to-NumPy-array)
-- [Plotting with Jupyter notebook](Plotting-with-Jupyter-notebook)
-- [Convert between SE3 and SO3](Convert-between-SE3-and-SO3)
+- [Convert pose object to NumPy array](#Convert-pose-object-to-NumPy-array)
+- [Plotting with Jupyter notebook](#Plotting-with-Jupyter-notebook)
+- [Convert between SE3 and SO3](#Convert-between-SE3-and-SO3)
 
 # Convert pose object to NumPy array
 
