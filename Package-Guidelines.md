@@ -25,7 +25,7 @@ You must set the variable `PYPI_PASSWORD` in the secrets section in the settings
 2. Update RELEASE or setup.py to increment the version number of the package
 3. On the main page of the package, click `Releases` in the right sidebar
 4. Click `Draft a new release`
-5. In the Release title, enter `v{version_number}` where `{version_number}` is replaced with what you entered in step 1.
+5. In the Release title, enter `v{version_number}` where `{version_number}` is replaced with what you entered in step 2.
 6. Click `Publish release`
 7. This will trigger GitHub to run tests and will rebuild docs on tests passing
 8. This will trigger a github workflow which will publish the package to PyPi
