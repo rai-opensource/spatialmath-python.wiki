@@ -78,3 +78,12 @@ A cell can create multiple figures, and you can use figure and axis handles to c
 
 
 # Colab
+
+The `inline` and `widget` modes work as described above.  For `widget` you must first do this
+
+```
+!pip install ipympl
+%matplotlib widget
+from google.colab import output
+output.enable_custom_widget_manager()
+```
