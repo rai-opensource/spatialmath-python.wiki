@@ -1,5 +1,7 @@
 # Just some rough initial notes
 
+THIS IS OUT OF DATE.  THERE ARE ISSUES WITH RUNNING PYTHON FROM CONDA ENVIRONMENTS THAT I DON'T HAVE THE MOTIVATION TO FIGURE OUT RIGHT NOW.
+
 Check your Python environment is at least Python 3
 
 ```
@@ -14,23 +16,26 @@ ans =
            Status: NotLoaded
     ExecutionMode: InProcess
 ```
+If you want to use a specific Python interpreter, for instance from a conda environment, use a command like this
+```
+>> pyenv(Version="~/opt/miniconda3/envs/dev/bin/python")
+```
 
 Check that the packages are in your Python path
 
 ```
-
 >> P = py.sys.path
 P = 
 
   Python list with no properties.
 
-    ['', '/opt/anaconda3/lib/python37.zip', '/opt/anaconda3/lib/python3.7', '/opt/anaconda3/lib/python3.7/lib-dynload', '/opt/anaconda3/lib/python3.7/site-packages', '/Users/corkep/code/bdsim', '/Users/corkep/code/robotics-toolbox-python', '/Users/corkep/code/machinevision-toolbox-python', '/Users/corkep/code/ropy']
+    ['', '/opt/anaconda3/lib/python37.zip', '/opt/anaconda3/lib/python3.7', '/opt/anaconda3/lib/python3.7/lib-dynload', '/opt/anaconda3/lib/python3.7/site-packages']
 ```
 
 If `spatial math` is not there, add it
 
 ```
->> insert(P,int32(0),'/Users/corkep/code/spatialmath-python')
+>> insert(P,int32(0),'~/code/spatialmath-python')  # adjust for your case
 >> P = py.sys.path
 P = 
 
