@@ -6,6 +6,14 @@ There are several ways to access Jupyter, all slightly different.  If you use [n
 
 At the top of the file you need to use a `%matplotlib` magic command with one of the following options: `inline`, `notebook`, `widget`.
 
+Which options can be used in which environments, and their features, are summarised below:
+
+| `%matplotlib` | Jupyter | Visual Code | Colab | animation | 3D rotation/zoom | 
+| ------------- | ------- | ----------- | ----- | --------- | ---------------- |
+| `inline`      | ✔️      |  ✔️         | ✔️   |           |         |
+| `notebook`    | ✔️      |             |  ✔️  | ✔️        | ✔️     |
+| `widget`      | ✔️      |             |   ✔️ | ✔️        | ✔️     |
+
 ## inline
 ```
 %matplotlib inline
@@ -34,6 +42,8 @@ trplot(transl(2,3,4))
 Multiple plots within a cell are added to the figure. The resulting graphic can be rotated or zoomed using the mouse.  
 
 While the figure is active or _on_ (the power switch icon), any figures created in subsequent cells are added to that figure.  If the figure is turned _off_, then new figures will be added to a new figure which starts in the _on_ state.
+
+This mode does not work Visual Code.
 
 ## widget
 ```
