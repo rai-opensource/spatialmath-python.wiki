@@ -43,7 +43,7 @@ Multiple plots within a cell are added to the figure. The resulting graphic can 
 
 While the figure is active or _on_ (the power switch icon), any figures created in subsequent cells are added to that figure.  If the figure is turned _off_, then new figures will be added to a new figure which starts in the _on_ state.
 
-This mode does not work in Visual Code.
+This mode is [not supported for Visual Studio](https://github.com/microsoft/vscode-jupyter/issues/4056).
 
 ## widget
 ```
