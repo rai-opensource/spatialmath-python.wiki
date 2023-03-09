@@ -12,7 +12,7 @@ Which options can be used in which environments, and their features, are summari
 | ------------- | ------- | ----------- | ----- | --------- | ---------------- |
 | `inline`      | ✔️      |  ✔️         | ✔️   |           |         |
 | `notebook`    | ✔️      |             |  ✔️  | ✔️        | ✔️     |
-| `widget`      | ✔️      |             |   ✔️ | ✔️        | ✔️     |
+| `widget`      | ✔️      |  ✔️         |   ✔️ | ✔️        | ✔️     |
 
 ## inline
 ```
