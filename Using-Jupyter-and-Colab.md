@@ -27,6 +27,8 @@ trplot(transl(2,3,4))
 
 Multiple plots within a cell are added to the figure. The resulting graphic in the notebook is a static PNG image, which cannot be rotated or zoomed.
 
+There is an implicit `plt.show()` at the end of the cell.  The plot is rendered and displayed at that point.  The plot is immutable and cannot be changed.  Even if you saved references to the figure number or `Axes` it cannot be changed.
+
 ## notebook
 
 ```
@@ -51,14 +53,16 @@ This mode is [not supported for Visual Studio](https://github.com/microsoft/vsco
 ```
 <img width="657" alt="Screenshot 2023-02-27 at 2 31 56 pm" src="https://user-images.githubusercontent.com/11801682/221474869-772a5dca-9d1b-4af5-bc6c-fee777d43d1f.png">
 
-`widget` is a synonym for `ipympl` and the package `ipympl` must be installed.  This backend provides much smoother and more performant axes rotation and zooming than `notebook`.  The `ipympl` package also supports a rich set of user interface components like sliders and radio buttons, 
+`widget` is a synonym for `ipympl` and the package `ipympl` must be installed.  This backend provides much smoother and more performant axes rotation and zooming than `notebook`.  The `ipympl` package also supports a rich set of user interface components like sliders and radio buttons.
+
+The programming model is quite different to `inline` in that figures are mutable and can be updated in later cells.  This means that if you want a new figure it must be created explicitly using something like `plt.figure()`
 
 ## Animation
 
 If the code to be executed is 
 
 ```
-tranimate(trans(1,2,3))
+tranimate(transl(1,2,3))
 ```
 then, except for the `inline` case, it will be animated inside the notebook figure and the axes can be rotated and zoomed manually at the same time.  The animation runs just once, and the cell has to be re-executed to re-run the animation.
 
